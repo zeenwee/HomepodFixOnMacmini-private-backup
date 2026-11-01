@@ -1,0 +1,13 @@
+.DS_Store
+AGENTS.md
+AGENTS.override.md
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*
+secrets*
+backups/

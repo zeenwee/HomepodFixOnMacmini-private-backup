@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>local.codex.homepod-network</string>
+<key>ProgramArguments</key><array><string>/bin/zsh</string><string>/Library/PrivilegedHelperTools/local.codex.homepod-network.zsh</string></array>
+<key>RunAtLoad</key><true/>
+<key>ProcessType</key><string>Background</string>
+<key>StandardOutPath</key><string>/var/log/local.codex.homepod-network.log</string>
+<key>StandardErrorPath</key><string>/var/log/local.codex.homepod-network.log</string>
+</dict></plist>
